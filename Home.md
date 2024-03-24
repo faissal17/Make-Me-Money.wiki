@@ -1,0 +1,3 @@
+# Make Me Money wiki
+
+Welcome to MMM (Make Me Money), MMM is a platform built to help anyone sick of having only one job, and can't make enough money, MMM is a platform where you can share your experiences, problems, and projects if you have some of them, share your experiences to help people find new websites to make money, also if you have any problem you found in any website, just share it and get help, otherwise help people making money and help yourself finish your job quickly if you have any project share it with us and people will help you finish it 
